@@ -1,9 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" requires="ezpublish 6.0">
+  <metadata>
   <name>Exponential Layouts Content Browser Core</name>
   <summary>Content browser core backend services for Exponential Layouts on Exponential Legacy / Exponential 6</summary>
-  <version>1.0.6</version>
+  <version>1.0.7</version>
+  <status>supported</status>
   <copyright>Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.</copyright>
   <license>GNU General Public License v2.0 (or any later version)</license>
   <author>7x</author>
+  </metadata>
 </extension>
